@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Кирилл Романов | QA Engineer</title>
+    <style>
+      :root {
+        --primary-color: #2c3e50;
+        --accent-color: #3498db;
+        --bg-light: #f4f7f6;
+        --text-dark: #333;
+        --text-gray: #777;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.6;
+        display: flex;
+        justify-content: center;
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1100px;
+        width: 95%;
+        background: var(--white);
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        border-radius: 12px;
+        overflow: hidden;
+        margin-top: 24px;
+        margin-bottom: 24px;
+      }
+
+      /* Левая часть — фото и имя */
+      .sidebar {
+        background-color: var(--primary-color);
+        color: var(--white);
+        padding: 40px 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .photo-wrapper {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin-bottom: 20px;
+        border: 5px solid var(--white);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      }
+
+      .photo-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .name-title h1 {
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+
+      .name-title p {
+        font-weight: 500;
+        opacity: 0.95;
+        font-size: 16px;
+      }
+
+      /* Правая часть — контент */
+      .content {
+        padding: 50px;
+      }
+
+      h2 {
+        color: var(--primary-color);
+        font-size: 22px;
+        margin-bottom: 18px;
+        border-bottom: 2px solid var(--accent-color);
+        display: inline-block;
+        padding-bottom: 6px;
+      }
+
+      p {
+        margin-bottom: 14px;
+        color: var(--text-dark);
+      }
+
+      /* Список кейсов/опыта */
+      .cases-list {
+        list-style: none;
+        margin-top: 12px;
+      }
+
+      .cases-list li {
+        position: relative;
+        padding-left: 22px;
+        margin-bottom: 10px;
+        color: var(--text-dark);
+      }
+
+      .cases-list li::before {
+        content: "•";
+        color: var(--accent-color);
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+
+      /* Стек технологий — теги */
+      .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 16px;
+      }
+
+      .tag {
+        background-color: #eef2f5;
+        border: 1px solid #dbe4eb;
+        color: var(--primary-color);
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      .tag:hover {
+        background-color: #dbe9f4;
+        cursor: default;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Левая колонка -->
+      <aside class="sidebar">
+        <div class="photo-wrapper">
+          <!-- Сюда поставь свою картинку -->
+          <img src="https://basket-16.wbbasket.ru/vol2578/part257814/257814198/images/big/1.webp" alt="Фото Кирилла Романова">
+        </div>
+        <div class="name-title">
+          <h1>Кирилл Романов</h1>
+          <p>QA Engineer</p>
+        </div>
+      </aside>
+
+      <!-- Правая колонка -->
+      <main class="content">
+        <section>
+          <h2>О себе</h2>
+          <p>Работаю тестировщиком с фокусом на ручное тестирование веб‑приложений и API. Спокойно отношусь к отсутствию или устареванию документации: самостоятельно уточняю требования через коммуникацию с командой и фиксирую их в виде тест‑кейсов и чек‑листов. В работе не ограничиваюсь проверкой по готовому ТЗ — прорабатываю негативные сценарии и ищу потенциальные точки отказа: анализирую, что и почему может сломаться, и проверяю эти гипотезы. Считаю, что качественное тестирование — это про проактивность и вклад в стабильность продукта.</p>
+        </section>
+
+        <section>
+          <h2>Опыт</h2>
+          <ul class="cases-list">
+            <li>Ежедневная работа в Яндекс Трекер.</li>
+            <li>Обучение и практика с ментором в группе из 14 учеников.</li>
+            <li>Клиент‑серверная архитектура и принципы работы HTTP.</li>
+            <li>Опыт работы с DevTools: вкладки Network, Applications; свойства — просмотр Local Storage и Session Storage, кэш браузера.</li>
+            <li>Ручное тестирование REST API нескольких микросервисов.</li>
+            <li>Работа с документацией в Swagger.</li>
+            <li>Опыт работы с Postman: коллекции, переменные, cURL, простые автотесты на JavaScript.</li>
+            <li>Работа с WSDL и протоколом SOAP.</li>
+            <li>Опыт тестирования требований к будущей фиче.</li>
+            <li>Применение на практике техник тест‑дизайна.</li>
+            <li>Применение GPT и нейросетей для ускорения решения рутинных задач в тестировании.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Стек</h2>
+          <div class="tech-stack">
+            <span class="tag">DevTools</span>
+            <span class="tag">REST API</span>
+            <span class="tag">Postman</span>
+            <span class="tag">Swagger</span>
+            <span class="tag">SOAP UI</span>
+            <span class="tag">chatGPT</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
